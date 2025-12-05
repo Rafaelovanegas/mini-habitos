@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f5f5f7;
+  color: #111827;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.app-header p {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+section {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+section h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.hint {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.habit-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  padding: 6px 0;
+}
+
+.habit-name span:first-child {
+  width: 18px;
+  text-align: right;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
+
+.habit-label {
+  flex: 1;
+  padding: 4px 6px;
+  border-radius: 8px;
+  outline: none;
+  border: 1px solid transparent;
+  cursor: text;
+}
+
+.habit-label:focus {
+  border-color: #3b82f6;
+  background: #eff6ff;
+}
+
+.habits-today {
+  margin-top: 4px;
+}
+
+.habit-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 0;
+  border-top: 1px solid #f3f4f6;
+}
+
+.habit-row:first-of-type {
+  border-top: none;
+}
+
+.habit-row-name {
+  flex: 1;
+  font-size: 0.95rem;
+}
+
+.habit-toggle {
+  border: none;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  background: #e5e7eb;
+  color: #111827;
+  transition: transform 0.05s ease-out, box-shadow 0.1s ease-out, background 0.1s;
+}
+
+.habit-toggle:active {
+  transform: scale(0.97);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.2);
+}
+
+.habit-row.done .habit-row-name {
+  text-decoration: line-through;
+  color: #059669;
+}
+
+.habit-row.done .habit-toggle {
+  background: #bbf7d0;
+  color: #065f46;
+}
+
+.progress-text {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.info {
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.small-text {
+  margin-top: 8px;
+  color: #9ca3af;
+}
+
+.secondary-btn {
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.secondary-btn:active {
+  transform: scale(0.97);
+}
+
+/* Mejoras para pantallas pequeñas */
+@media (max-width: 400px) {
+  .app {
+    padding: 12px;
+  }
+  section {
+    padding: 12px;
+  }
+}

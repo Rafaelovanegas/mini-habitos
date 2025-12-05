@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini Hábitos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- iPhone: que parezca app -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Mini Hábitos" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Mini Hábitos</h1>
+      <p id="today-date"></p>
+    </header>
+
+    <main class="app-main">
+      <section class="habits-config">
+        <h2>Mis 3 hábitos</h2>
+        <p class="hint">Toca el texto para editar el nombre.</p>
+
+        <div class="habit-name">
+          <span>1.</span>
+          <span class="habit-label" contenteditable="true" data-habit-id="0">
+            Leer 10 minutos
+          </span>
+        </div>
+        <div class="habit-name">
+          <span>2.</span>
+          <span class="habit-label" contenteditable="true" data-habit-id="1">
+            Mover el cuerpo
+          </span>
+        </div>
+        <div class="habit-name">
+          <span>3.</span>
+          <span class="habit-label" contenteditable="true" data-habit-id="2">
+            Respirar consciente 1 min
+          </span>
+        </div>
+      </section>
+
+      <section class="habits-today">
+        <h2>Hoy</h2>
+        <p id="progress-text" class="progress-text"></p>
+
+        <div class="habit-row" data-habit-id="0">
+          <div class="habit-row-name" id="habit-row-name-0">Leer 10 minutos</div>
+          <button class="habit-toggle">Marcar hecho</button>
+        </div>
+
+        <div class="habit-row" data-habit-id="1">
+          <div class="habit-row-name" id="habit-row-name-1">Mover el cuerpo</div>
+          <button class="habit-toggle">Marcar hecho</button>
+        </div>
+
+        <div class="habit-row" data-habit-id="2">
+          <div class="habit-row-name" id="habit-row-name-2">Respirar consciente 1 min</div>
+          <button class="habit-toggle">Marcar hecho</button>
+        </div>
+      </section>
+
+      <section class="info">
+        <button id="reset-today" class="secondary-btn">Resetear hoy</button>
+        <p class="small-text">
+          Los datos se guardan en este dispositivo usando <code>localStorage</code>.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
